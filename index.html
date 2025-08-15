@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consultor Pedro</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 me-4 colunaEsquerda">
+        <div class="logomarca">
+          <img src="./images/logoMarca.png" alt="logoDaConcessionaria">
+        </div>
+
+        <header>
+          <div class="profile">
+              <img src="./images/perfil.jpg" alt="fotoDoVendedor">
+            <div>
+              <h1>Pedro Paulo</h1>
+              <p>Consultor de vendas</p>
+              <span>Especialista em veículos novos e seminovos</span>
+            </div>
+          </div>
+          <button id="buttonDesktop" class="button">Gerar QRCode</button>
+        </header>
+
+        <nav>
+          <a href="https://www.instagram.com/"><i class="bi bi-instagram"></i></a>
+          <a href="https://wa.me/"><i class="bi bi-whatsapp"></i></a>
+          <a href="" class="vCard"><i class="bi bi-download"></i></a>
+          <a href=""><i class="bi bi-share" data-titulo="Meu contato" data-link="https://uiverse.io/"></i></a>
+          <a href="" class="QRCodeBotao"><i class="bi bi-qr-code"></i></a>
+        </nav>
+      </div>
+    
+      <div class="col-md-7">
+        <main>
+          <section class="buttonsMarcas">
+            <button class="marca" data-carro="volvo"><img src="./images/volvoLogo.png" alt="logo da Volvo"></button>
+            <button class="marca" data-carro="bmw"><img src="./images/bmwLogo.png" alt="logo da Bmw"></button>
+            <button class="marca" data-carro="mercedes"><img src="./images/mercedesLogo.png" alt="logo da Mercedes"></button>
+            <button class="marca" data-carro="porsche"><img class="porscheLogo" src="./images/porscheLogo.png" alt="logo da Porsche"></button>
+          </section>
+
+          <section class="conteinerCarros">
+            <div id="volvo" class="cardCarros ativo">
+              <div>
+                <img src="./images/volvoBG.png" alt="foto da Volvo">
+                <h3>Volvo XC60</h3>
+                <p>R$ 400,000</p>
+                <button class="saibaMais" data-target="#modalVolvo">Saiba mais</button>
+                <a href="https://api.whatsapp.com/send?phone=5519993016396&text=Gostaria%20de%20mais%20informacoes%20sobre%20o%20Volvo%20XC60" class="whats">whatsapp</a>
+              </div>
+              <div class="infosCarros">
+                <p>2025</p>
+                <p>2.0 turbo</p>
+                <p>310 cv</p>
+                <p>Híbrido</p>
+              </div>
+            </div>
+            <div id="modalVolvo" class="modalDetalhes">
+              <div class="modalInfos">
+                <a href=""><i class="bi bi-arrow-left-square botaoFecharDetalhes"></i></a>
+                  <div id="foto">
+                    <img src="./images/1.png" alt="foto da Volvo">
+                    <h2>Volvo XC60</h2>
+                  </div>
+                  <div id="descricao">
+                    <p>
+                      Excelente oportunidade! IPVA Pago, Abertura do porta-malas elétrico, Ajuste elétrico - banco motorista, 
+                      Ajuste elétrico - banco passageiro, Ar-condicionado dual zone, Bluetooth, Câmera 360º, GPS, Paddle shift,
+                      Teto solar, Teto Solar Funcional, Volante multifuncional OBS.
+                    </p>
+                    <a href="https://api.whatsapp.com/send?phone=5519993016396&text=Gostaria%20de%20mais%20informacoes%20sobre%20o%20Volvo%20XC60" class="whatsModal">Falar com vendedor</a>
+                  </div>                
+                <div class="fundo"></div>
+              </div>
+            </div>
+
+            <div id="bmw" class="cardCarros">
+              <div>
+                <img src="./images/bmwBG.png" alt="foto da Bmw">
+                <h3>BMW 320i</h3>
+                <p>R$ 270,000</p>
+                <button class="saibaMais" data-target="#modalBMW">Saiba mais</button>
+                <a href="https://api.whatsapp.com/send?phone=5519993016396&text=Gostaria%20de%20mais%20informacoes%20sobre%20o%20BMW%20320i" class="whats">whatsapp</a>
+              </div>
+              <div class="infosCarros">
+                <p>2023</p>
+                <p>2.0 turbo</p>
+                <p>Sedã</p>
+                <p>Gasolina</p>
+              </div>
+            </div>
+            <div id="modalBMW" class="modalDetalhes">
+              <div class="modalInfos">
+                <a href=""><i class="bi bi-arrow-left-square botaoFecharDetalhes"></i></a>
+                  <div id="foto">
+                    <img src="./images/5.png" alt="foto da BMW">
+                    <h2>BMW 320i</h2>
+                  </div>
+                  <div id="descricao">
+                    <p>
+                      Excelente oportunidade! IPVA Pago, Abertura do porta-malas elétrico, Ajuste elétrico - banco motorista, 
+                      Ajuste elétrico - banco passageiro, Ar-condicionado dual zone, Bluetooth, Câmera 360º, GPS, Paddle shift,
+                      Teto solar, Teto Solar Funcional, Volante multifuncional OBS.
+                    </p>
+                    <a href="https://api.whatsapp.com/send?phone=5519993016396&text=Gostaria%20de%20mais%20informacoes%20sobre%20o%20BMW%20320i" class="whatsModal">Falar com vendedor</a>
+                  </div>  
+                <div class="fundo"></div>
+              </div>
+            </div>
+            
+            <div id="mercedes" class="cardCarros">
+              <div>
+                <img src="./images/mercedesBG.png" alt="foto da Mercedes">
+                <h3>Mercedes GLE</h3>
+                <p>R$ 280,000</p>
+                <button class="saibaMais" data-target="#modalMercedes">Saiba mais</button>
+                <a href="https://api.whatsapp.com/send?phone=5519993016396&text=Gostaria%20de%20mais%20informacoes%20sobre%20o%20Mercedes%20GLE" class="whats">whatsapp</a>
+              </div>
+              <div class="infosCarros">
+                <p>2018</p>
+                <p>3.0</p>
+                <p>Coupé</p>
+                <p>Gasolina</p>
+              </div>
+            </div>
+            <div id="modalMercedes" class="modalDetalhes">
+              <div class="modalInfos">
+                <a href=""><i class="bi bi-arrow-left-square botaoFecharDetalhes"></i></a>
+                  <div id="foto">
+                    <img src="./images/7.png" alt="foto da Mercedes">
+                    <h2>Mercedes GLE</h2>
+                  </div>
+                  <div id="descricao">
+                    <p>
+                      Excelente oportunidade! IPVA Pago, Abertura do porta-malas elétrico, Ajuste elétrico - banco motorista, 
+                      Ajuste elétrico - banco passageiro, Ar-condicionado dual zone, Bluetooth, Câmera 360º, GPS, Paddle shift,
+                      Teto solar, Teto Solar Funcional, Volante multifuncional OBS.
+                    </p>
+                    <a href="https://api.whatsapp.com/send?phone=5519993016396&text=Gostaria%20de%20mais%20informacoes%20sobre%20o%20Mercedes%20GLE" class="whatsModal">Falar com vendedor</a>
+                  </div>  
+                <div class="fundo"></div>
+              </div>
+            </div>
+
+            <div id="porsche" class="cardCarros">
+              <div>
+                <img src="./images/porscheBG.png" alt="foto da Porsche">
+                <h3>Porsche 911</h3>
+                <p>R$ 900,000</p>
+                <button class="saibaMais" data-target="#modalPorsche">Saiba mais</button>
+                <a href="https://api.whatsapp.com/send?phone=5519993016396&text=Gostaria%20de%20mais%20informacoes%20sobre%20o%20Porsche%20911" class="whats">whatsapp</a>
+              </div>
+              <div class="infosCarros">
+                <p>2024</p>
+                <p>3.0 turbo</p>
+                <p>Coupé</p>
+                <p>Gasolina</p>
+              </div>
+            </div>
+            <div id="modalPorsche" class="modalDetalhes">
+              <div class="modalInfos">
+                <a href=""><i class="bi bi-arrow-left-square botaoFecharDetalhes"></i></a>
+                  <div id="foto">
+                    <img src="./images/4.png" alt="foto da Porsche">
+                    <h2>Porsche 911</h2>
+                  </div>
+                  <div id="descricao">
+                    <p>
+                      Excelente oportunidade! IPVA Pago, Abertura do porta-malas elétrico, Ajuste elétrico - banco motorista, 
+                      Ajuste elétrico - banco passageiro, Ar-condicionado dual zone, Bluetooth, Câmera 360º, GPS, Paddle shift,
+                      Teto solar, Teto Solar Funcional, Volante multifuncional OBS.
+                    </p>
+                    <a href="https://api.whatsapp.com/send?phone=5519993016396&text=Gostaria%20de%20mais%20informacoes%20sobre%20o%20Porsche%20911" class="whatsModal">Falar com vendedor</a>
+                  </div>  
+                <div class="fundo"></div>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <div class="video">
+          <h2>Disponível em breve!</h2>
+          <iframe 
+            src="https://www.youtube.com/embed/cQX-QXxwGvA?si=Wf6Ou7wFEFKqgZVN" 
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <footer>
+          <input class="url" type="text" value="https://teste-simple-dealers-1dsv.vercel.app/">
+          <button id="buttonMobile" class="button">Gerar QRCode</button>
+
+          <div class="modal">
+            <div class="modalInfo">
+              <i class="bi bi-x-circle botaoFechar"></i>
+              <div class="qrcode"></div>
+              <h3>Escaneie o QRCode!</h3>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>
